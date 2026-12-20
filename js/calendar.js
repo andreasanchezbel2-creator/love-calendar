@@ -16,6 +16,24 @@ import { renderJanuary02 } from "../days/jan-02.js";
 import { renderJanuary03 } from "../days/jan-03.js";
 import { renderJanuary04 } from "../days/jan-04.js";
 import { renderJanuary05 } from "../days/jan-05.js";
+import { renderJanuary06 } from "../days/jan-06.js";
+import { renderJanuary07 } from "../days/jan-07.js";
+import { renderJanuary08 } from "../days/jan-08.js";
+import { renderJanuary09 } from "../days/jan-09.js";
+import { renderJanuary10 } from "../days/jan-10.js";
+import { renderJanuary11 } from "../days/jan-11.js";
+import { renderJanuary12 } from "../days/jan-12.js";
+import { renderJanuary13 } from "../days/jan-13.js";
+import { renderJanuary14 } from "../days/jan-14.js";
+import { renderJanuary15 } from "../days/jan-15.js";
+import { renderJanuary16 } from "../days/jan-16.js";
+import { renderJanuary17 } from "../days/jan-17.js";
+import { renderJanuary18 } from "../days/jan-18.js";
+import { renderJanuary19 } from "../days/jan-19.js";
+import { renderJanuary20 } from "../days/jan-20.js";
+import { renderJanuary21 } from "../days/jan-21.js";
+import { renderJanuary22 } from "../days/jan-22.js";
+import { renderJanuary23 } from "../days/jan-23.js";
 
 
 const START = new Date(2026, 11, 20);
@@ -58,8 +76,8 @@ export function renderCalendar(root) {
     const isCompleted = completedDates.has(key);
     const isToday = key === todayKey;
     
-    // TEMPORARILY UNLOCK ALL DAYS
-    const isUnlocked = true;
+    // Unlock each day on its date and keep it unlocked afterward.
+    const isUnlocked = key <= todayKey;
 
     const button = document.createElement("button");
     button.type = "button";
@@ -273,7 +291,7 @@ if (key === "2027-01-02") {
   renderJanuary02(root, ({ result }) => {
     const note = result === "win"
       ? "You fit perfectly into my life, like the last piece of sushi in the box. Te amo hermosa. 🍣"
-      : "I couldn't fit it all in, but my heart is always full of you. Happy New Year, sexy. 🍱";
+      : "I couldn't fit it all in, but my heart is always full of you. Te amo preciosaaa, sexy. 🍱";
 
     saveMemory({
       date: key,
@@ -289,7 +307,7 @@ if (key === "2027-01-03") {
   renderJanuary03(root, ({ result }) => {
     const note = result === "win"
       ? "You’re sweeter than all the treats in the sky. Te amo hermosa. 🧁"
-      : "I dropped the ball (and the macarons). But I won’t drop you. Happy New Year, sexy. 🍞";
+      : "I dropped the ball (and the macarons). But I won’t drop you. Como te quiero y te deseo. 🍞";
 
     saveMemory({
       date: key,
@@ -305,7 +323,7 @@ if (key === "2027-01-04") {
   renderJanuary04(root, ({ result }) => {
     const note = result === "win"
       ? "You’re the comfort in my cup. Te amo hermosa. 🍲"
-      : "I spilled the broth, but I’m still here for you. Happy New Year, sexy. 🥣";
+      : "I spilled the broth, but I’m still here for you. Lo que haria por tenerte cerquita. 🥣";
 
     saveMemory({
       date: key,
@@ -333,6 +351,285 @@ if (key === "2027-01-05") {
   });
   return;
 }
+if (key === "2027-01-06") {
+  renderJanuary06(root, ({ result }) => {
+    const note = result === "win"
+      ? "We’re making something sweet together, one step at a time. Te amo hermosa. 🎂"
+      : "The grid got full, but my heart for you is infinite. Te quieroooo. 🧁";
+
+    saveMemory({
+      date: key,
+      title: "January 6 — Sweet Merge: 2048 Bakery",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-07") {
+  renderJanuary07(root, ({ result }) => {
+    const note = result === "win"
+      ? "You’re the warmth in my clouds. Te amo hermosa. ☁️"
+      : "I spilled the broth, but I’m still here for you. hey, sexy. 🥣";
+
+    saveMemory({
+      date: key,
+      title: "January 7 — Cloud Kitchen: Floating Scramble",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-08") {
+  renderJanuary08(root, ({ result }) => {
+    const note = result === "win"
+      ? "I’m winning at life because I have you. Te amo hermosa. 🍓"
+      : "The bot won this round, but I always win your heart. Ayoooo....hi sexy. 🫐";
+
+    saveMemory({
+      date: key,
+      title: "January 8 — Berry Battle: Connect 4",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-09") {
+  renderJanuary09(root, ({ result }) => {
+    const note = result === "win"
+      ? "Our love story is my favorite thing to write down. Te amo hermosa. 📝"
+      : "I couldn't stick the landing, but I'm stuck on you. Happy New Year, sexy. ✨";
+
+    saveMemory({
+      date: key,
+      title: "January 9 — Journal Joy: Sticker Match",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-10") {
+  renderJanuary10(root, ({ result }) => {
+    const note = result === "win"
+      ? "You’re the spell I never want to break. Te amo hermosa. 🧪✨"
+      : "My potion failed, but my love for you is permanent. Happy New Year, sexy. 🧙‍♀️";
+
+    saveMemory({
+      date: key,
+      title: "January 10 — Wicked Brews: Potion Master",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-11") {
+  renderJanuary11(root, ({ result }) => {
+    if (result === "win") {
+      saveMemory({
+        date: key,
+        title: "January 11 — Library Love: Shelf Organizer",
+        note: "You’re the best chapter in my story. Te amo hermosa. 📚"
+      });
+    }
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-12") {
+  renderJanuary12(root, ({ result }) => {
+    if (result === "win") {
+      saveMemory({
+        date: key,
+        title: "January 12 — Cozy Corner: Spot the Difference",
+        note: "I love every little detail about you. Te amo hermosa. 🛏️"
+      });
+    }
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-13") {
+  renderJanuary13(root, ({ result }) => {
+    const note = result === "win"
+      ? "You keep me grounded even when I feel like I'm floating. Te amo hermosa. 🎈"
+      : "I let go, but I'm still holding onto you. Happy New Year, sexy. 🎋";
+
+    saveMemory({
+      date: key,
+      title: "January 13 — Sky High: Balloon Cat Hangman",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-14") {
+  renderJanuary14(root, ({ result }) => {
+    const note = result === "win"
+      ? "You’re the ace in my deck. Te amo hermosa. 🃏"
+      : "I drew a bad hand, but I’m still playing for you. Happy New Year, sexy. 🎴";
+
+    saveMemory({
+      date: key,
+      title: "January 14 — Royal Flush: Higher or Lower",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-15") {
+  renderJanuary15(root, ({ result }) => {
+    if (result === "win") {
+      saveMemory({
+        date: key,
+        title: "January 15 — Starlight Match: Constellation Memory",
+        note: "You’re my guiding star in the darkest night. Te amo hermosa. 🌟"
+      });
+    }
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-16") {
+  renderJanuary16(root, ({ result }) => {
+    if (result === "win") {
+      saveMemory({
+        date: key,
+        title: "January 16 — Garden Bloom: Petal Spelling Bee",
+        note: "You make my life bloom in ways I never imagined. Te amo hermosa. 🌸"
+      });
+    }
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-17") {
+  renderJanuary17(root, ({ result }) => {
+    const note = result === "win"
+      ? "You’re the queen/king of my heart. Te amo hermosa. 👑"
+      : "The castle walls are high, but my love for you breaks through them. Happy New Year, sexy. 🏰";
+
+    saveMemory({
+      date: key,
+      title: "January 17 — Royal Court: TriPeaks Solitaire",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-18") {
+  renderJanuary18(root, ({ result }) => {
+    const note = result === "win"
+      ? "We fit together perfectly, like the last piece of the puzzle. Te amo hermosa. 🧩"
+      : "I couldn't fit it all in, but my heart is always full of you. Happy New Year, sexy. 🎁";
+
+    saveMemory({
+      date: key,
+      title: "January 18 — Cozy Blocks: Block Blast",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-19") {
+  renderJanuary19(root, ({ result }) => {
+    const note = result === "win"
+      ? "You’re the perfect shot in my life. Te amo hermosa. 🎱"
+      : "I missed the pocket, but I never miss you. Happy New Year, sexy. 🎱";
+
+    saveMemory({
+      date: key,
+      title: "January 19 — Pool Side: 8-Ball Aim",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-20") {
+  renderJanuary20(root, ({ result }) => {
+    const note = result === "win"
+      ? "You’re the best companion on this wild ride. Te amo hermosa. 🦆"
+      : "I got stuck in traffic, but I’m always coming back to you. Happy New Year, sexy. 🚗";
+
+    saveMemory({
+      date: key,
+      title: "January 20 — Ducky Dash: Crossy Road",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-21") {
+  renderJanuary21(root, ({ result }) => {
+    const note = result === "win"
+      ? "You’re the sweetest thing I’ve ever tasted. Te amo hermosa. 🍓"
+      : "I burned the kitchen down, but I’d never burn our love. Happy New Year, sexy. 🍑";
+
+    saveMemory({
+      date: key,
+      title: "January 21 — Pastry Slice: Fruit Ninja",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-22") {
+  renderJanuary22(root, ({ result }) => {
+    const note = result === "win"
+      ? "You’re the best adventure I’ve ever been on. Te amo preciosaaa. 🐱"
+      : "I tripped, but I’m still running towards you. Happy New Year, sexy . 🏃‍♂️";
+
+    saveMemory({
+      date: key,
+      title: "January 22 — Cat Dash: 3-Lane Runner",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-23") {
+  renderJanuary23(root, ({ result }) => {
+    if (result === "win") {
+      saveMemory({
+        date: key,
+        title: "January 23 — Grand Finale: Cloud Hopper & Boba Pop",
+        note: "The best prize of all is you. Thank you for 6 amazing months. Te amo. 🎁❤️"
+      });
+    }
+
+    renderCalendar(root);
+  });
+  return;
+}
+
 
 
   root.innerHTML = `
