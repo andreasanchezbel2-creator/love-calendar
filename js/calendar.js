@@ -6,7 +6,16 @@ import { renderDecember23 } from "../days/dec-23.js";
 import { renderDecember24 } from "../days/dec-24.js";
 import { renderDecember25 } from "../days/dec-25.js";
 import { renderDecember26 } from "../days/dec-26.js";
-
+import { renderDecember27 } from "../days/dec-27.js";
+import { renderDecember28 } from "../days/dec-28.js";
+import { renderDecember29 } from "../days/dec-29.js";
+import { renderDecember30 } from "../days/dec-30.js";
+import { renderDecember31 } from "../days/dec-31.js";
+import { renderJanuary01 } from "../days/jan-01.js";
+import { renderJanuary02 } from "../days/jan-02.js";
+import { renderJanuary03 } from "../days/jan-03.js";
+import { renderJanuary04 } from "../days/jan-04.js";
+import { renderJanuary05 } from "../days/jan-05.js";
 
 
 const START = new Date(2026, 11, 20);
@@ -155,6 +164,169 @@ if (key === "2026-12-26") {
       date: key,
       title: "December 26 — Purrfect Blackjack",
       note: noteByResult[result] ?? noteByResult.push
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+
+if (key === "2026-12-27") {
+  renderDecember27(root, ({ result }) => {
+    const note = result === "win"
+      ? "You’re faster than a bunny on espresso! (Love you, speedy)"
+      : "The hedgehogs got me. Next time, I’ll be faster. (Hey... sexy...)";
+
+    saveMemory({
+      date: key,
+      title: "December 27 — Bunny Burrow: Whack-a-Mole",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+
+  
+}
+if (key === "2026-12-28") {
+  renderDecember28(root, ({ result }) => {
+    const note = result === "win"
+      ? "You’re sweeter than honey. (And I’m not just saying that because I want a snack.)"
+      : "I crashed and burned. But I’ll fly back to you. (Hey... sexy...)";
+
+    saveMemory({
+      date: key,
+      title: "December 28 — Honeycomb Hop: Flappy Bee",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2026-12-29") {
+  renderDecember29(root, ({ result }) => {
+    const note = result === "win"
+      ? "A picnic with just you and me... I can't wait. Te amo hermosa."
+      : "I got tangled up, but my love for you is straight and true. (I miss you)";
+
+    saveMemory({
+      date: key,
+      title: "December 29 — Picnic Pals: Caterpillar Snake",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2026-12-30") {
+  renderDecember30(root, ({ result }) => {
+    const note = result === "win"
+      ? "Your voice is the sweetest melody in my morning. Te amo hermosa."
+      : "I missed the beat, but I never miss you. (I miss you so much)";
+
+    saveMemory({
+      date: key,
+      title: "December 30 — Morning Chorus: Rhythm Tap",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2026-12-31") {
+  renderDecember31(root, ({ result }) => {
+    const note = result === "win"
+      ? 'Happy New Year, my love. Here’s to our first year of "us". Te amo hermosa. 🎆'
+      : "I tripped on the way to you. But I’m still coming. Happy New Year, sexy. 🎇";
+
+    saveMemory({
+      date: key,
+      title: "December 31 — Midnight Garden: Minesweeper Sunrise",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-01") {
+  renderJanuary01(root, ({ result }) => {
+    const note = result === "win"
+      ? "Happy New Year, my love. May our year be as sweet and fluffy as these pancakes. Te amo hermosa. 🥞"
+      : "I started the year with a mess, but I promise to clean it up for you. Happy New Year, sexy. 🧇";
+
+    saveMemory({
+      date: key,
+      title: "January 1 — Fresh Start: Pancake Stacker",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-02") {
+  renderJanuary02(root, ({ result }) => {
+    const note = result === "win"
+      ? "You fit perfectly into my life, like the last piece of sushi in the box. Te amo hermosa. 🍣"
+      : "I couldn't fit it all in, but my heart is always full of you. Happy New Year, sexy. 🍱";
+
+    saveMemory({
+      date: key,
+      title: "January 2 — Bento Bliss: Grid Packer",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-03") {
+  renderJanuary03(root, ({ result }) => {
+    const note = result === "win"
+      ? "You’re sweeter than all the treats in the sky. Te amo hermosa. 🧁"
+      : "I dropped the ball (and the macarons). But I won’t drop you. Happy New Year, sexy. 🍞";
+
+    saveMemory({
+      date: key,
+      title: "January 3 — Sweet Tooth: Catch the Treats",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-04") {
+  renderJanuary04(root, ({ result }) => {
+    const note = result === "win"
+      ? "You’re the comfort in my cup. Te amo hermosa. 🍲"
+      : "I spilled the broth, but I’m still here for you. Happy New Year, sexy. 🥣";
+
+    saveMemory({
+      date: key,
+      title: "January 4 — Soup Kitchen: Floating Scramble",
+      note
+    });
+
+    renderCalendar(root);
+  });
+  return;
+}
+if (key === "2027-01-05") {
+  renderJanuary05(root, ({ result }) => {
+    const note = result === "win"
+      ? "6 months of us. Every moment with you is my favorite picture. Te amo hermosa. ❤️"
+      : "I couldn't finish the puzzle, but I’ve already got my heart in yours.";
+
+    saveMemory({
+      date: key,
+      title: "January 5 — Our Memory: Jigsaw Puzzle",
+      note
     });
 
     renderCalendar(root);

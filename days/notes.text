@@ -1,7 +1,3 @@
-import { renderDecember27 } from "../days/dec-27.js";
-import { renderDecember28 } from "../days/dec-28.js";
-import { renderDecember29 } from "../days/dec-29.js";
-import { renderDecember30 } from "../days/dec-30.js";
 import { renderDecember31 } from "../days/dec-31.js";
 import { renderJanuary01 } from "../days/jan-01.js";
 import { renderJanuary02 } from "../days/jan-02.js";
